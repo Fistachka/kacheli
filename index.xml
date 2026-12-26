@@ -2,7 +2,7 @@
 <level>
   <owner>Fistachka</owner>
   <repo>kacheli</repo>
-  <version>v1.0.6</version>
+  <version>v1.0.7</version>
   <next number="1" owner="Fistachka" repo="kacheli2"/>
   <readme>
     <ru>4b045f9e9aa4573ff0b609decaf1576e57f4339018b2488b32d39b42b2a46179</ru>
@@ -31,7 +31,7 @@
     <bpm>160</bpm>
     <lowestNote>18</lowestNote>
     <tonalities>4</tonalities>
-    <video name="2.mp4" size="1667292" type="video/mp4" volume="1">03b7f3110ef933822d27ebac9b102a781e800799a57e8298d2736d0b9defa50f</video>
+    <video name="2t.mp4" size="712848" type="video/mp4" volume="1">e9f5550c7136b4ea128d1429ef534a2b234ad117760052c290b228df6b81e777</video>
     <notes>
       <note number="1" values="58" ticks="259" durationTicks="144" ppq="96" velocity="0.787"/>
       <note number="2" values="68" ticks="403" durationTicks="48" ppq="96" velocity="0.63"/>
@@ -47,7 +47,7 @@
     <bpm>160</bpm>
     <lowestNote>18</lowestNote>
     <tonalities>4</tonalities>
-    <video name="3.mp4" size="1416902" type="video/mp4" volume="1">967abd1e8832fc0c21a9d9f350d53fef8a217ceafe69c0d5dafee606787fe540</video>
+    <video name="3t.mp4" size="685906" type="video/mp4" volume="1">6c8317b9264d77d266af3652e85f2a530ed7ceb42412b8ea2d4dcf5e124c339d</video>
     <notes>
       <note number="1" values="398" ticks="232" durationTicks="144" ppq="96" velocity="0.787"/>
       <note number="2" values="48" ticks="376" durationTicks="48" ppq="96" velocity="0.63"/>
@@ -64,7 +64,7 @@
     <bpm>160</bpm>
     <lowestNote>18</lowestNote>
     <tonalities>4</tonalities>
-    <video name="4.mp4" size="1414218" type="video/mp4" volume="1">23f8c74d9a3c6aa4bfea5c0a32ded29840c5ebfd51db0db38f76e687865f2b59</video>
+    <video name="4t.mp4" size="697209" type="video/mp4" volume="1">76d6c39b377154b265bcbadd71f3f95f6af4379f5d3af42316b17d852a7702aa</video>
     <notes>
       <note number="1" values="68" ticks="176" durationTicks="48" ppq="96" velocity="0.787"/>
       <note number="2" values="58" ticks="224" durationTicks="30" ppq="96" velocity="0.709"/>
@@ -80,7 +80,7 @@
     <bpm>160</bpm>
     <lowestNote>18</lowestNote>
     <tonalities>4</tonalities>
-    <video name="5.mp4" size="1259152" type="video/mp4" volume="0.5">caca0fbbacff806cf90a166b1091b56261e30b6f334834cfd42ed49da18c6192</video>
+    <video name="5t.mp4" size="623763" type="video/mp4" volume="0.5">fcc4e868ae6053c5361fb07e5baeeec7dc9584142cd84bfffa0a2ef7358a8d4f</video>
     <notes>
       <note number="1" values="58" ticks="207" durationTicks="144" ppq="96" velocity="0.787"/>
       <note number="2" values="68" ticks="349" durationTicks="48" ppq="96" velocity="0.63"/>
@@ -97,7 +97,7 @@
     <bpm>160</bpm>
     <lowestNote>18</lowestNote>
     <tonalities>4</tonalities>
-    <video name="6.mp4" size="1365862" type="video/mp4" volume="0.5">06e0478e86d40eb0cc3267699d8979936155f8b8196ccd8eb2c31f0e184078ed</video>
+    <video name="6t.mp4" size="662479" type="video/mp4" volume="0.5">c45cd881f60e4416384b1bea58c59ed8ad92ae61abd70424ffb5ed286a50d3b0</video>
     <notes>
       <note number="1" values="398" ticks="263" durationTicks="144" ppq="96" velocity="0.787"/>
       <note number="2" values="48" ticks="407" durationTicks="48" ppq="96" velocity="0.63"/>
@@ -113,7 +113,7 @@
     <bpm>160</bpm>
     <lowestNote>18</lowestNote>
     <tonalities>4</tonalities>
-    <video name="7.mp4" size="1522537" type="video/mp4" volume="0.5">b2832dbe7fd064731ae2f1b0c32db9639aa90d8028ec93fe1b9b682b6d8e7705</video>
+    <video name="7t.mp4" size="684684" type="video/mp4" volume="0.5">feee50100154c90a7af047b1d7cfa0ba182d495857945a555b259c58e7ac1d38</video>
     <notes>
       <note number="1" values="68" ticks="174" durationTicks="48" ppq="96" velocity="0.787"/>
       <note number="2" values="78" ticks="234" durationTicks="44" ppq="96" velocity="0.709"/>
@@ -130,7 +130,7 @@
     <bpm>160</bpm>
     <lowestNote>18</lowestNote>
     <tonalities>4</tonalities>
-    <video name="8.mp4" size="1418017" type="video/mp4" volume="0.5">dedec9432bfedecbfa51263edc37ce246ba6dcfcd631ee1718c1e6a88a315d9b</video>
+    <video name="8t.mp4" size="635401" type="video/mp4" volume="0.5">75235873af6b7c81489613b047e6d71b95a63ffe357012748532a74894b29ad0</video>
     <notes>
       <note number="1" values="58" ticks="163" durationTicks="33" ppq="96" velocity="0.756"/>
       <note number="2" values="58" ticks="211" durationTicks="44" ppq="96" velocity="0.709"/>
@@ -146,7 +146,7 @@
     <bpm>160</bpm>
     <lowestNote>18</lowestNote>
     <tonalities>4</tonalities>
-    <video name="9.mp4" size="1526376" type="video/mp4" volume="0.5">9a89d7e6fa0e2c493c288f251e58a5991d16bb84a1b4cb2209106497c77de634</video>
+    <video name="9t.mp4" size="675251" type="video/mp4" volume="0.5">637b875bdb623ccd1e6da4b96154ef8ba7998b06e5e51ce209b69fea1771945b</video>
     <notes>
       <note number="1" values="68" ticks="167" durationTicks="48" ppq="96" velocity="0.78"/>
       <note number="2" values="78" ticks="230" durationTicks="44" ppq="96" velocity="0.709"/>
@@ -163,7 +163,7 @@
     <bpm>160</bpm>
     <lowestNote>79</lowestNote>
     <tonalities>4</tonalities>
-    <video name="10.mp4" size="1556782" type="video/mp4" volume="0.5">54a3a5c4f77420dffa1538132bee74bfe9c98305286b40d0dca9dc7c4752edcb</video>
+    <video name="10t.mp4" size="684503" type="video/mp4" volume="0.5">5675715f49d89760857b8723121177c8a38f57fd7f7e49970a6ecd52400953b9</video>
     <notes>
       <note number="1" values="58" ticks="168" durationTicks="33" ppq="96" velocity="0.709"/>
       <note number="2" values="58" ticks="216" durationTicks="45" ppq="96" velocity="0.709"/>
