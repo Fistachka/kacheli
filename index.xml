@@ -2,7 +2,7 @@
 <level>
   <owner>Fistachka</owner>
   <repo>kacheli</repo>
-  <version>v1.0.5</version>
+  <version>v1.0.6</version>
   <next number="1" owner="Fistachka" repo="kacheli2"/>
   <readme>
     <ru>4b045f9e9aa4573ff0b609decaf1576e57f4339018b2488b32d39b42b2a46179</ru>
@@ -28,24 +28,22 @@
   </exercise>
   <exercise number="2">
     <scale>minor</scale>
-    <cadenceVariant>harmonic</cadenceVariant>
     <bpm>160</bpm>
     <lowestNote>18</lowestNote>
     <tonalities>4</tonalities>
     <video name="2.mp4" size="1667292" type="video/mp4" volume="1">03b7f3110ef933822d27ebac9b102a781e800799a57e8298d2736d0b9defa50f</video>
     <notes>
-      <note number="1" values="58" ticks="262" durationTicks="144" ppq="96" velocity="0.787"/>
-      <note number="2" values="68" ticks="406" durationTicks="48" ppq="96" velocity="0.63"/>
-      <note number="3" values="58" ticks="454" durationTicks="48" ppq="96" velocity="0.787"/>
-      <note number="4" values="38" ticks="502" durationTicks="48" ppq="96" velocity="0.709"/>
-      <note number="5" values="28" ticks="550" durationTicks="48" ppq="96" velocity="0.787"/>
-      <note number="6" values="18" ticks="598" durationTicks="48" ppq="96" velocity="0.709"/>
-      <note number="7" values="28" ticks="646" durationTicks="288" ppq="96" velocity="0.787"/>
+      <note number="1" values="58" ticks="259" durationTicks="144" ppq="96" velocity="0.787"/>
+      <note number="2" values="68" ticks="403" durationTicks="48" ppq="96" velocity="0.63"/>
+      <note number="3" values="58" ticks="451" durationTicks="48" ppq="96" velocity="0.787"/>
+      <note number="4" values="38" ticks="499" durationTicks="48" ppq="96" velocity="0.709"/>
+      <note number="5" values="28" ticks="547" durationTicks="48" ppq="96" velocity="0.787"/>
+      <note number="6" values="18" ticks="595" durationTicks="48" ppq="96" velocity="0.709"/>
+      <note number="7" values="28" ticks="643" durationTicks="288" ppq="96" velocity="0.787"/>
     </notes>
   </exercise>
   <exercise number="3">
     <scale>chromaticminor</scale>
-    <cadenceVariant>harmonic</cadenceVariant>
     <bpm>160</bpm>
     <lowestNote>18</lowestNote>
     <tonalities>4</tonalities>
@@ -53,10 +51,10 @@
     <notes>
       <note number="1" values="398" ticks="232" durationTicks="144" ppq="96" velocity="0.787"/>
       <note number="2" values="48" ticks="376" durationTicks="48" ppq="96" velocity="0.63"/>
-      <note number="3" values="58" ticks="424" durationTicks="42" ppq="96" velocity="0.787"/>
+      <note number="3" values="58" ticks="424" durationTicks="35" ppq="96" velocity="0.787"/>
       <note number="4" values="58" ticks="472" durationTicks="48" ppq="96" velocity="0.709"/>
       <note number="5" values="68" ticks="520" durationTicks="48" ppq="96" velocity="0.787"/>
-      <note number="6" values="78" ticks="568" durationTicks="44" ppq="96" velocity="0.709"/>
+      <note number="6" values="78" ticks="568" durationTicks="34" ppq="96" velocity="0.709"/>
       <note number="7" values="78" ticks="617" durationTicks="96" ppq="96" velocity="0.787"/>
       <note number="8" values="68" ticks="723" durationTicks="96" ppq="96" velocity="0.63"/>
     </notes>
@@ -69,12 +67,12 @@
     <video name="4.mp4" size="1414218" type="video/mp4" volume="1">23f8c74d9a3c6aa4bfea5c0a32ded29840c5ebfd51db0db38f76e687865f2b59</video>
     <notes>
       <note number="1" values="68" ticks="176" durationTicks="48" ppq="96" velocity="0.787"/>
-      <note number="2" values="58" ticks="224" durationTicks="44" ppq="96" velocity="0.709"/>
-      <note number="3" values="58" ticks="272" durationTicks="96" ppq="96" velocity="0.787"/>
+      <note number="2" values="58" ticks="224" durationTicks="30" ppq="96" velocity="0.709"/>
+      <note number="3" values="58" ticks="271" durationTicks="97" ppq="96" velocity="0.787"/>
       <note number="4" values="48" ticks="368" durationTicks="96" ppq="96" velocity="0.63"/>
-      <note number="5" values="18" ticks="558" durationTicks="48" ppq="96" velocity="0.787"/>
-      <note number="6" values="28" ticks="610" durationTicks="44" ppq="96" velocity="0.709"/>
-      <note number="7" values="28" ticks="677" durationTicks="192" ppq="96" velocity="0.787"/>
+      <note number="5" values="18" ticks="563" durationTicks="48" ppq="96" velocity="0.787"/>
+      <note number="6" values="28" ticks="621" durationTicks="44" ppq="96" velocity="0.709"/>
+      <note number="7" values="28" ticks="691" durationTicks="192" ppq="96" velocity="0.787"/>
     </notes>
   </exercise>
   <exercise number="5">
@@ -96,7 +94,6 @@
   </exercise>
   <exercise number="6">
     <scale>chromaticminor</scale>
-    <cadenceVariant>harmonic</cadenceVariant>
     <bpm>160</bpm>
     <lowestNote>18</lowestNote>
     <tonalities>4</tonalities>
@@ -113,7 +110,6 @@
   </exercise>
   <exercise number="7">
     <scale>minor</scale>
-    <cadenceVariant>harmonic</cadenceVariant>
     <bpm>160</bpm>
     <lowestNote>18</lowestNote>
     <tonalities>4</tonalities>
@@ -121,64 +117,61 @@
     <notes>
       <note number="1" values="68" ticks="174" durationTicks="48" ppq="96" velocity="0.787"/>
       <note number="2" values="78" ticks="234" durationTicks="44" ppq="96" velocity="0.709"/>
-      <note number="3" values="188" ticks="296" durationTicks="88" ppq="96" velocity="0.787"/>
-      <note number="4" values="188" ticks="402" durationTicks="96" ppq="96" velocity="0.709"/>
-      <note number="5" values="188" ticks="596" durationTicks="44" ppq="96" velocity="0.768"/>
-      <note number="6" values="188" ticks="650" durationTicks="44" ppq="96" velocity="0.709"/>
-      <note number="7" values="188" ticks="702" durationTicks="93" ppq="96" velocity="0.787"/>
-      <note number="8" values="58" ticks="805" durationTicks="96" ppq="96" velocity="0.709"/>
+      <note number="3" values="188" ticks="288" durationTicks="85" ppq="96" velocity="0.787"/>
+      <note number="4" values="188" ticks="393" durationTicks="177" ppq="96" velocity="0.709"/>
+      <note number="5" values="188" ticks="596" durationTicks="35" ppq="96" velocity="0.768"/>
+      <note number="6" values="188" ticks="650" durationTicks="32" ppq="96" velocity="0.709"/>
+      <note number="7" values="188" ticks="698" durationTicks="93" ppq="96" velocity="0.787"/>
+      <note number="8" values="58" ticks="802" durationTicks="96" ppq="96" velocity="0.709"/>
     </notes>
   </exercise>
   <exercise number="8">
     <scale>minor</scale>
-    <cadenceVariant>harmonic</cadenceVariant>
     <bpm>160</bpm>
     <lowestNote>18</lowestNote>
     <tonalities>4</tonalities>
     <video name="8.mp4" size="1418017" type="video/mp4" volume="0.5">dedec9432bfedecbfa51263edc37ce246ba6dcfcd631ee1718c1e6a88a315d9b</video>
     <notes>
-      <note number="1" values="68" ticks="223" durationTicks="41" ppq="96" velocity="0.732"/>
-      <note number="2" values="68" ticks="290" durationTicks="20" ppq="96" velocity="0.614"/>
-      <note number="3" values="68" ticks="325" durationTicks="80" ppq="96" velocity="0.795"/>
-      <note number="4" values="58" ticks="413" durationTicks="38" ppq="96" velocity="0.732"/>
-      <note number="5" values="58" ticks="478" durationTicks="19" ppq="96" velocity="0.654"/>
-      <note number="6" values="58" ticks="511" durationTicks="29" ppq="96" velocity="0.701"/>
-      <note number="7" values="58" ticks="580" durationTicks="23" ppq="96" velocity="0.598"/>
+      <note number="1" values="58" ticks="163" durationTicks="33" ppq="96" velocity="0.756"/>
+      <note number="2" values="58" ticks="211" durationTicks="44" ppq="96" velocity="0.709"/>
+      <note number="3" values="68" ticks="259" durationTicks="82" ppq="96" velocity="0.787"/>
+      <note number="4" values="68" ticks="361" durationTicks="96" ppq="96" velocity="0.709"/>
+      <note number="5" values="58" ticks="459" durationTicks="96" ppq="96" velocity="0.709"/>
+      <note number="6" values="48" ticks="551" durationTicks="96" ppq="96" velocity="0.709"/>
+      <note number="7" values="38" ticks="652" durationTicks="240" ppq="96" velocity="0.787"/>
     </notes>
   </exercise>
   <exercise number="9">
     <scale>minor</scale>
-    <cadenceVariant>harmonic</cadenceVariant>
     <bpm>160</bpm>
     <lowestNote>18</lowestNote>
     <tonalities>4</tonalities>
     <video name="9.mp4" size="1526376" type="video/mp4" volume="0.5">9a89d7e6fa0e2c493c288f251e58a5991d16bb84a1b4cb2209106497c77de634</video>
     <notes>
-      <note number="1" values="18" ticks="120" durationTicks="54" ppq="96" velocity="0.748"/>
-      <note number="2" values="18" ticks="185" durationTicks="34" ppq="96" velocity="0.606"/>
-      <note number="3" values="78" ticks="224" durationTicks="86" ppq="96" velocity="0.811"/>
-      <note number="4" values="68" ticks="320" durationTicks="38" ppq="96" velocity="0.748"/>
-      <note number="5" values="18" ticks="377" durationTicks="25" ppq="96" velocity="0.654"/>
-      <note number="6" values="78" ticks="410" durationTicks="35" ppq="96" velocity="0.772"/>
-      <note number="7" values="68" ticks="468" durationTicks="32" ppq="96" velocity="0.717"/>
-      <note number="8" values="18" ticks="508" durationTicks="44" ppq="96" velocity="0.669"/>
+      <note number="1" values="68" ticks="167" durationTicks="48" ppq="96" velocity="0.78"/>
+      <note number="2" values="78" ticks="230" durationTicks="44" ppq="96" velocity="0.709"/>
+      <note number="3" values="188" ticks="294" durationTicks="85" ppq="96" velocity="0.78"/>
+      <note number="4" values="188" ticks="398" durationTicks="177" ppq="96" velocity="0.709"/>
+      <note number="5" values="188" ticks="581" durationTicks="35" ppq="96" velocity="0.764"/>
+      <note number="6" values="188" ticks="635" durationTicks="32" ppq="96" velocity="0.709"/>
+      <note number="7" values="188" ticks="690" durationTicks="93" ppq="96" velocity="0.78"/>
+      <note number="8" values="58" ticks="792" durationTicks="96" ppq="96" velocity="0.709"/>
     </notes>
   </exercise>
   <exercise number="10">
     <scale>minor</scale>
-    <cadenceVariant>harmonic</cadenceVariant>
     <bpm>160</bpm>
-    <lowestNote>879</lowestNote>
+    <lowestNote>79</lowestNote>
     <tonalities>4</tonalities>
     <video name="10.mp4" size="1556782" type="video/mp4" volume="0.5">54a3a5c4f77420dffa1538132bee74bfe9c98305286b40d0dca9dc7c4752edcb</video>
     <notes>
-      <note number="1" values="7" ticks="187" durationTicks="41" ppq="96" velocity="0.74"/>
-      <note number="2" values="7" ticks="254" durationTicks="26" ppq="96" velocity="0.598"/>
-      <note number="3" values="6" ticks="287" durationTicks="86" ppq="96" velocity="0.803"/>
-      <note number="4" values="5" ticks="381" durationTicks="38" ppq="96" velocity="0.74"/>
-      <note number="5" values="7" ticks="441" durationTicks="25" ppq="96" velocity="0.654"/>
-      <note number="6" values="6" ticks="481" durationTicks="35" ppq="96" velocity="0.772"/>
-      <note number="7" values="5" ticks="536" durationTicks="32" ppq="96" velocity="0.717"/>
+      <note number="1" values="58" ticks="168" durationTicks="33" ppq="96" velocity="0.709"/>
+      <note number="2" values="58" ticks="216" durationTicks="45" ppq="96" velocity="0.709"/>
+      <note number="3" values="68" ticks="268" durationTicks="76" ppq="96" velocity="0.787"/>
+      <note number="4" values="68" ticks="360" durationTicks="96" ppq="96" velocity="0.709"/>
+      <note number="5" values="58" ticks="456" durationTicks="96" ppq="96" velocity="0.709"/>
+      <note number="6" values="79" ticks="552" durationTicks="96" ppq="96" velocity="0.709"/>
+      <note number="7" values="18" ticks="648" durationTicks="192" ppq="96" velocity="0.787"/>
     </notes>
   </exercise>
 </level>
